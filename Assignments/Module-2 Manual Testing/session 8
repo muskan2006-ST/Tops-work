@@ -1,1 +1,31 @@
+Task 1.
+Clear Requirements for ( Feature Flipkart- Add to cart)
+Req 1. User must be able to click on add to cart button.
+Req 2. User must be able to Add product into Cart.
+Req 3. User must be able to add wishlist into cart.
+Req.4  User must be able to Remove Product from cart.
+Req 5. User must be able to view Suggested product. 
+
+Task 2.
+prepare Test case for Requirements of add to cart feature.
+Requirement Id   Requirement Discription                               Test Case Id         Test Case Discription
+   101          User must be able to click on add to cart button.         101             To Verify with click on cart Button.
+   102          User must be able to Add product into Cart.               102             To Verify  with select product into cart. 
+   103          User must be able to add wishlist into cart.              103             To Verify with add multiple product into cart.
+   104          User must be able to Remove Product from cart.            104             To Verify with add product into cart and remove them.
+   105          User must be able to view Suggested product.              105.1           To Verify with click on suggested prouct            
+                                                                          105.2            To Verify with add valid product into cart.
+                                                                          105.3            To Verify with view product on screen.
+Task3 
+Prepare Defect Report
+ Test step              Test Data           Defect Id      Expected Result                         Actual Result   Pass/Fail
+1. Open Flipkart app.   product :  Mobile     101          View My selected product into cart.     
+2. Search product.
+3. click on add to cart.
+ 
+
+Task 4.
+Difference between Forword Tracebility and Backword Tracebility
+
+
 
