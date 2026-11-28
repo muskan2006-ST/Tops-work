@@ -15,3 +15,28 @@ STLC of Flipkart - style login module
 5) Test case execution   :- The Tester execute the test cases for  develop the login module. 
 6) Defect and Reporting  :- The Tester find defect or bugs in development process of login module and create the report of all defect.
 7) Test closer           :- Tester create the report for developer and after fix the defects its time to close the test process.
+Task 3.
+Design Test case for login module in Bookk My Show app.
+1. Function# :- 1   
+2.Function Name :- Loggin page
+3.Test Scenario# :- 101 
+4.Test Scenario discription:- To check with Valid Cradetionals.
+                              
+5.Test case#  Test Case Discription                            Test Step                Test Data               Expected Result     Actual Result    Pass/Fail      
+   101.1    To verify with valid username and Password.  1. Open app.                 Username :4567382910    Login successfully.  As expexted.      pass
+                                                         2. Click on sign Up          Password: 4567382910    
+                                                         3. Enter username and password.                                                  
+                                                        4. Click on Login Button.                                                    
+   101.2      To verify with valid Username.            1. Open app.                   Username : 4567382910  Login successfully   Error Massege .  Fail 
+                                                        2. Click on sign Up            Password : 4567839027             
+                                                        3. Enter username and password.                                                                    
+                                                        4. Click on Login Button.    
+  101.3             To verify with valid  passwoord.    1. Open app.                   Username : 4567382943     Login successfully   Error Massege .   Fail                                               
+                                                        2. Click on sign Up            Password: 4567382910    
+                                                        3. Enter username and password.      
+                                                        4. Click on Login Button. 
+Task 4.
+
+
+
+    
