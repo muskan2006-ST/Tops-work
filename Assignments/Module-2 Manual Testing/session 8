@@ -1,31 +1,31 @@
-Task 1.
-Clear Requirements for ( Feature Flipkart- Add to cart)
-Req 1. User must be able to click on add to cart button.
-Req 2. User must be able to Add product into Cart.
-Req 3. User must be able to add wishlist into cart.
-Req.4  User must be able to Remove Product from cart.
-Req 5. User must be able to view Suggested product. 
+Task 1. 5 Clear Requirements ( Instagram Signup Feature)
+1. REQ - 01 : User should able to sign up using a valid 10 digit number or a valid emial address.
+2. REQ - 02 : User must receive a 6 -digit OTP (One Time Password) on the entered mobile number or email for verification.
+3. REQ - 03 : User must create a password that is at least 6 characters long.
+4. REQ - 04 : User must enter a unique username that is not already taken by another instagram account.
+5. REQ-  05 : User must be a least 13 years old (verified via Date of birth ) to complete the signup process.
 
-Task 2.
-prepare Test case for Requirements of add to cart feature.
-Requirement Id   Requirement Discription                               Test Case Id         Test Case Discription
-   101          User must be able to click on add to cart button.         101             To Verify with click on cart Button.
-   102          User must be able to Add product into Cart.               102             To Verify  with select product into cart. 
-   103          User must be able to add wishlist into cart.              103             To Verify with add multiple product into cart.
-   104          User must be able to Remove Product from cart.            104             To Verify with add product into cart and remove them.
-   105          User must be able to view Suggested product.              105.1           To Verify with click on suggested prouct            
-                                                                          105.2            To Verify with add valid product into cart.
-                                                                          105.3            To Verify with view product on screen.
-Task3 
-Prepare Defect Report
- Test step              Test Data           Defect Id      Expected Result                         Actual Result   Pass/Fail
-1. Open Flipkart app.   product :  Mobile     101          View My selected product into cart.     
-2. Search product.
-3. click on add to cart.
- 
-
-Task 4.
-Difference between Forword Tracebility and Backword Tracebility
-
-
+Task 2 & Task 3. Requirement Tracebility Matrix (RTM) with Defect IDs
+Requirement ID     Requirement Description        Test Case ID      Test Case Description                                 Defect ID
+REQ-01             Sign up using a valid mobile     TC-01           Enter a valid email address and click 'Next'           NO Defect
+                   number or email address                           to verify it process to the OTP screen.
+REQ-02            Receive a 6-digit OTP for         TC-02          Enter a valid 10- digit mobile number nd verify         NO Defect
+                  account verification.                              if the 6-digit OTP is received within 30 seconds.
+REQ-03            Creste a password with at         TC-03            Enter a 4- charavter password and verify that an       NO Defect
+                   least  6  characters.                             error massage is shown and the 'Next' button stays
+                                                                        disabled.
+REQ -04          Enter a unique username            TC-04            Enter an already existing username and verify that a      No Defect 
+                    not used by others.                               green tick is not shown.
+REQ -05         User must be at least 13           TC -05           Select a date of Birth making the user 10 years old        DEF-o2 
+                 years old (DOB check).                              and verify that account creation is blocked.             ( Signup button 
+                                                                                                                              remained enabled for
+                                                                                                                              underage user).
+Task 4 : Difference between Forward and Backward Tracebility
+. Forward Tracebility ensures that every requirement is covered by at least one test case so no feature is left untested. It moves from 
+  Requirement - Test Case _Defect .
+E.G. from table : Tracing REQ -02 ( OTP requirement ) Forward to TC-02 and linkig it to DEF-01.  
+. Backward Tracebility ensure that every test case or defect maps back to a valid business requirement  so we do not test unnecessary 
+  features. It moves from Defect / Test case - Requirement .
+E.G. from table :Tracing DEF -02 ( Signup button issue ) Backward to TC-05 and confirming it violates REQ - 05 ( Age limit rule).
+  
 
