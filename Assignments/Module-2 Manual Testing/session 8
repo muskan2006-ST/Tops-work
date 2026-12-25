@@ -24,7 +24,12 @@ Task 4 : Difference between Forward and Backward Tracebility
 . Forward Tracebility ensures that every requirement is covered by at least one test case so no feature is left untested. It moves from 
   Requirement - Test Case _Defect .
 E.G. from table : Tracing REQ -02 ( OTP requirement ) Forward to TC-02 and linkig it to DEF-01.  
-. Backward Tracebility ensure that every test case or defect maps back to a valid business requirement  so we do not test unnecessary 
+. Backward Tracebility ensure that every test case or defect maps back to a valid business requirement  so we do not test unnecessary
+
+
+
+
+
   features. It moves from Defect / Test case - Requirement .
 E.G. from table :Tracing DEF -02 ( Signup button issue ) Backward to TC-05 and confirming it violates REQ - 05 ( Age limit rule).
   
